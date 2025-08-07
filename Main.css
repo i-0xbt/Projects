@@ -1,0 +1,175 @@
+* {
+    box-sizing: border-box;
+}
+
+body,
+html {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    font-family: Arial, sans-serif;
+    background-color: #eee;
+}
+
+h1 {
+    background-color: white;
+    padding: 20px;
+    margin: 0;
+    text-align: center;
+}
+
+.gess-game {
+    flex-grow: 1;
+    text-align: center;
+    width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    padding: 20px 0;
+    overflow: auto;
+}
+
+.gess-game .game-area {
+    text-align: center;
+}
+
+.inputs div {
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    span {
+        font-size: 30px;
+        margin-right: 15px;
+    }
+
+    input {
+        width: 65px;
+        height: 55px;
+        margin-left: 6px;
+        font-size: 30px;
+        text-align: center;
+        border: none;
+        border-bottom: 5px solid #333;
+        caret-color: rgb(167, 89, 6);
+
+        &:focus {
+            outline: none;
+            border-bottom-color: rgb(167, 89, 6);
+        }
+
+        &.letter-correct {
+            background-color: rgba(5, 174, 5, 0.527);
+            color: white;
+        }
+
+        &.letter-correct-not-in {
+            background-color: rgba(234, 153, 4, 0.656);
+            color: white;
+
+        }
+
+        &.letter-incorrect {
+            background-color: rgba(255, 0, 0, 0.574);
+            color: white;
+        }
+
+        &.letter-empty {
+            background-color: white;
+            color: black;
+        }
+    }
+}
+
+.disabled {
+    opacity: 0.5;
+    pointer-events: none;
+}
+
+.message {
+    text-align: center;
+    font-weight: bold;
+    font-size: 30px;
+
+    span {
+        display: block;
+        font-weight: bold;
+        font-size: 50px;
+        color: rgb(167, 89, 6);
+        text-transform: capitalize;
+        margin-top: 15px;
+
+    }
+
+    p {
+        margin-top: 15px;
+    }
+}
+
+button {
+    width: 250px;
+    height: 40px;
+    margin-top: 30px;
+    margin-left: 10px;
+    font-size: 20px;
+    border-radius: 15px;
+    border: 1px solid #013502;
+
+    &.check {
+        background-color: #333;
+        color: rgb(205, 209, 213);
+    }
+
+    &.hint {
+        background-color: #047208c8;
+        color: rgb(205, 209, 213);
+    }
+}
+
+.gess-game .key-colors .key-color {
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    font-size: 20px;
+    background-color: white;
+    margin-bottom: 10px;
+}
+
+.gess-game .key-colors .key-color .key {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    margin: 0 10px 0 0;
+}
+
+.gess-game .key-colors .key-color .key.correct {
+    background-color: green;
+}
+
+.gess-game .key-colors .key-color .key.correct-not-in {
+    background-color: orange;
+}
+
+.gess-game .key-colors .key-color .key.incorrect {
+    background-color: red;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #333;
+    color: white;
+    /* position: fixed; */
+    /* bottom: 0; */
+    width: 100%;
+    /* left: 0; */
+    font-size: x-large;
+
+}
